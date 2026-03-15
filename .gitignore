@@ -1,0 +1,20 @@
+# Private keys
+*.key
+
+# Logs
+*.log
+*.out
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.env
+
+# GeoIP databases (large files)
+geoip_data/
+
+# OS files
+.DS_Store
